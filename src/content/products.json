@@ -86,8 +86,8 @@
     "imagen": "cyc010",
     "galeria": null,
     "descripcion": null,
-    "precio": null,
-    "precioUnidad": null,
+    "precio": 13500,
+    "precioUnidad": "PAQUETE",
     "destacado": false,
     "visible": true,
     "orden": 5
