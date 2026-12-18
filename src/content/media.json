@@ -202,6 +202,19 @@
     "version": "1263ab26c3"
   },
   {
+    "id": "cyc010",
+    "alt": "Nuevo producto",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 1082398,
+    "origen": "panel",
+    "version": "2ed9118f74"
+  },
+  {
     "id": "cyc012-2",
     "alt": "MILLARE CYC-002 CM X 18 METROS",
     "variantes": [
