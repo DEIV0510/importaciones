@@ -91,5 +91,35 @@
     "destacado": false,
     "visible": true,
     "orden": 5
+  },
+  {
+    "id": "producto-1797628767066",
+    "nombre": "Nuevo producto",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": null,
+    "galeria": null,
+    "descripcion": null,
+    "precio": null,
+    "precioUnidad": null,
+    "destacado": false,
+    "visible": true,
+    "orden": 6
+  },
+  {
+    "id": "producto-1797628771933",
+    "nombre": "Nuevo producto",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": null,
+    "galeria": null,
+    "descripcion": null,
+    "precio": null,
+    "precioUnidad": null,
+    "destacado": false,
+    "visible": true,
+    "orden": 7
   }
 ]
