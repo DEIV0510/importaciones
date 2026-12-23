@@ -166,5 +166,20 @@
     "destacado": false,
     "visible": true,
     "orden": 10
+  },
+  {
+    "id": "producto-1798055009153",
+    "nombre": "MILLARE CYC-019 3CM X 18 METROS",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": "cyc019",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 18000,
+    "precioUnidad": "PAQUETE",
+    "destacado": false,
+    "visible": true,
+    "orden": 11
   }
 ]
