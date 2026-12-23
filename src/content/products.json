@@ -211,5 +211,20 @@
     "destacado": false,
     "visible": true,
     "orden": 13
+  },
+  {
+    "id": "producto-1798056850162",
+    "nombre": "Nuevo producto",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": null,
+    "galeria": null,
+    "descripcion": null,
+    "precio": null,
+    "precioUnidad": null,
+    "destacado": false,
+    "visible": true,
+    "orden": 14
   }
 ]
