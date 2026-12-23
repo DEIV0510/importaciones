@@ -241,6 +241,19 @@
     "version": "3d8fd79fe4"
   },
   {
+    "id": "cyc019",
+    "alt": "MILLARRE CYC-019 3CM X 18 METROS",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 1029814,
+    "origen": "panel",
+    "version": "968a270fcb"
+  },
+  {
     "id": "elastico-espigado",
     "alt": "Elastico espigado",
     "variantes": [
