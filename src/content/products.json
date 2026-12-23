@@ -214,17 +214,32 @@
   },
   {
     "id": "producto-1798056850162",
-    "nombre": "Nuevo producto",
+    "nombre": "MILLARE CYC-020 2CM X 18 METROS",
     "categorias": [
-      "confeccion"
+      "adornos"
     ],
-    "imagen": null,
+    "imagen": "cyc020",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 14500,
+    "precioUnidad": "PAQUETE",
+    "destacado": false,
+    "visible": true,
+    "orden": 14
+  },
+  {
+    "id": "producto-1798057133349",
+    "nombre": "MILLARE CYC-23 CSC023 X 18 METROS",
+    "categorias": [
+      "adornos"
+    ],
+    "imagen": "cyc023",
     "galeria": null,
     "descripcion": null,
     "precio": null,
     "precioUnidad": null,
     "destacado": false,
     "visible": true,
-    "orden": 14
+    "orden": 15
   }
 ]
