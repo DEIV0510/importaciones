@@ -227,6 +227,19 @@
     "origen": "panel"
   },
   {
+    "id": "cyc017",
+    "alt": "MILLARE CYC-017 2.5CM X 18 METROS",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 949559,
+    "origen": "panel",
+    "version": "3d8fd79fe4"
+  },
+  {
     "id": "elastico-espigado",
     "alt": "Elastico espigado",
     "variantes": [
