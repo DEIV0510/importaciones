@@ -181,5 +181,20 @@
     "destacado": false,
     "visible": true,
     "orden": 11
+  },
+  {
+    "id": "producto-1798055227232",
+    "nombre": "MILLARE CYC-021 2.3CM X 18 METROS",
+    "categorias": [
+      "adornos"
+    ],
+    "imagen": "cyc021",
+    "galeria": null,
+    "descripcion": null,
+    "precio": null,
+    "precioUnidad": null,
+    "destacado": false,
+    "visible": true,
+    "orden": 12
   }
 ]
