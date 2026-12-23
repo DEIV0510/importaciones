@@ -94,26 +94,26 @@
   },
   {
     "id": "producto-1797628767066",
-    "nombre": "Nuevo producto",
+    "nombre": "MILLARE CYC-017 2.5CM X 18 METROS",
     "categorias": [
-      "confeccion"
+      "adornos"
     ],
-    "imagen": null,
+    "imagen": "cyc017",
     "galeria": null,
     "descripcion": null,
-    "precio": null,
-    "precioUnidad": null,
+    "precio": 19500,
+    "precioUnidad": "PAQUETE",
     "destacado": false,
     "visible": true,
     "orden": 6
   },
   {
     "id": "producto-1797628771933",
-    "nombre": "Nuevo producto",
+    "nombre": "MILLARE CYC-012 1.3CM X 18 METROS",
     "categorias": [
       "confeccion"
     ],
-    "imagen": null,
+    "imagen": "cyc012-2",
     "galeria": null,
     "descripcion": null,
     "precio": null,
@@ -121,5 +121,35 @@
     "destacado": false,
     "visible": true,
     "orden": 7
+  },
+  {
+    "id": "producto-1798048523407",
+    "nombre": "MILLARRE CYC-019 3CM X 18 METROS",
+    "categorias": [
+      "adornos"
+    ],
+    "imagen": "cyc019",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 18000,
+    "precioUnidad": "PAQUETE",
+    "destacado": false,
+    "visible": true,
+    "orden": 8
+  },
+  {
+    "id": "producto-1798048652261",
+    "nombre": "MILLARE CYC-011 1.5CM X 18 METROS",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": "cyc011",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 15000,
+    "precioUnidad": "PAQUETE",
+    "destacado": false,
+    "visible": true,
+    "orden": 9
   }
 ]
