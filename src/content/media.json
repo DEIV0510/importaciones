@@ -345,6 +345,19 @@
     "version": "9e36102eb1"
   },
   {
+    "id": "cyc025",
+    "alt": "MILLARE CYC-025 2.5 X 18 METROS",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 874841,
+    "origen": "panel",
+    "version": "9bd9ececc0"
+  },
+  {
     "id": "elastico-espigado",
     "alt": "Elastico espigado",
     "variantes": [
