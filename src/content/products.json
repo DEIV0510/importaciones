@@ -196,5 +196,20 @@
     "destacado": false,
     "visible": true,
     "orden": 12
+  },
+  {
+    "id": "producto-1798055706841",
+    "nombre": "MILLARE CYC-015 2CM X 18 METROS",
+    "categorias": [
+      "adornos"
+    ],
+    "imagen": "cyc015",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 14500,
+    "precioUnidad": "PAQUETE",
+    "destacado": false,
+    "visible": true,
+    "orden": 13
   }
 ]
