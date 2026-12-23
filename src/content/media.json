@@ -319,6 +319,19 @@
     "version": "ea336099b9"
   },
   {
+    "id": "cyc023",
+    "alt": "MILLARE CYC-23 CSC023 X 18 METROS",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 889578,
+    "origen": "panel",
+    "version": "9e36102eb1"
+  },
+  {
     "id": "elastico-espigado",
     "alt": "Elastico espigado",
     "variantes": [
