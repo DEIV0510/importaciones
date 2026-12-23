@@ -151,5 +151,20 @@
     "destacado": false,
     "visible": true,
     "orden": 9
+  },
+  {
+    "id": "producto-1798049252264",
+    "nombre": "MILLARE CYC-018 1.7CM X 18 METROS",
+    "categorias": [
+      "adornos"
+    ],
+    "imagen": "cyc018",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 14000,
+    "precioUnidad": null,
+    "destacado": false,
+    "visible": true,
+    "orden": 10
   }
 ]
