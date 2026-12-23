@@ -241,6 +241,19 @@
     "version": "db856bad90"
   },
   {
+    "id": "cyc015",
+    "alt": "MILLARE CYC-015 2CM X 18 METROS",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 707382,
+    "origen": "panel",
+    "version": "4c2a4cfedc"
+  },
+  {
     "id": "cyc017",
     "alt": "MILLARE CYC-017 2.5CM X 18 METROS",
     "variantes": [
