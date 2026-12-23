@@ -241,5 +241,35 @@
     "destacado": false,
     "visible": true,
     "orden": 15
+  },
+  {
+    "id": "producto-1798058427923",
+    "nombre": "MILLARE CYC-022  3CM X 18 METROS",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": "cyc022",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 21500,
+    "precioUnidad": null,
+    "destacado": false,
+    "visible": true,
+    "orden": 16
+  },
+  {
+    "id": "producto-1798062060629",
+    "nombre": "MILLARE CYC-025 2.5 X 18 METROS",
+    "categorias": [
+      "confeccion"
+    ],
+    "imagen": "cyc025",
+    "galeria": null,
+    "descripcion": null,
+    "precio": 12500,
+    "precioUnidad": "paquete",
+    "destacado": false,
+    "visible": true,
+    "orden": 17
   }
 ]
