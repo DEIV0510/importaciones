@@ -319,6 +319,19 @@
     "version": "ea336099b9"
   },
   {
+    "id": "cyc022",
+    "alt": "MILLARE CYC-022  3CM X 18 METROS",
+    "variantes": [
+      "sm",
+      "lg",
+      "fallback",
+      "hero"
+    ],
+    "bytes": 1184592,
+    "origen": "panel",
+    "version": "ab7840c6fe"
+  },
+  {
     "id": "cyc023",
     "alt": "MILLARE CYC-23 CSC023 X 18 METROS",
     "variantes": [
